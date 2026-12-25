@@ -1,0 +1,255 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:8158/index.html
+Subject: LEARNIFY
+Date: Thu, 24 Dec 2026 15:12:34 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--WAnb0qejYB1kAwzmc7f5k0V183N7QgOk4H1pqYIRdf----"
+
+
+------MultipartBoundary--WAnb0qejYB1kAwzmc7f5k0V183N7QgOk4H1pqYIRdf----
+Content-Type: text/html
+Content-ID: <frame-6FEEB263B71C28903BDDF11B984C5BF2@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://127.0.0.1:8158/index.html
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-f8958747-6501-4a9a-9fae-7d70dfddc20c@mhtml.blink" /><link rel="stylesheet" type="text/css" href="cid:css-d248a72f-a308-4351-b5f7-799e7d337611@mhtml.blink" /><!-- Injected code, this is not present in original code --><meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+    
+    
+    <!-- Injected code, this is not present in original code -->
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEARNIFY</title>
+
+</head><c-toggler style="transform: translate(2px, 330px); display: none;"></c-toggler>
+<body>
+
+<header>
+<h1>LEARNIFY ✨</h1>
+<p>Learn Something New Every Day</p>
+</header>
+
+<nav>
+<a href="http://127.0.0.1:8158/index.html#home">Home</a>
+<a href="http://127.0.0.1:8158/index.html#learn">Learn</a>
+<a href="http://127.0.0.1:8158/index.html#tools">Tools</a>
+<a href="http://127.0.0.1:8158/index.html#quiz">Quiz</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to LEARNIFY!</h2>
+<p>Your learning journey starts here.</p>
+<p>Learn English, Maths and General Knowledge.</p>
+</section>
+
+<section id="learn">
+<div class="card">
+<h2>🇬🇧 English Learning</h2>
+<p>Hello = Namaste</p>
+<p>Thank You = Dhanyavaad</p>
+<p>Beautiful = Sundar</p>
+<p>Knowledge = Gyaan</p>
+</div>
+
+<div class="card">
+<h2>📚 Study Tips</h2>
+<p>1. Study every day.</p>
+<p>2. Revise your lessons.</p>
+<p>3. Take short breaks.</p>
+<p>4. Believe in yourself.</p>
+</div>
+</section>
+
+<section class="card" id="tools">
+<h2>🧮 Maths Calculator</h2>
+<input id="a" type="number" placeholder="First number">
+<input id="b" type="number" placeholder="Second number">
+<br>
+<button>Add +</button>
+<button>Subtract -</button>
+<button>Multiply ×</button>
+<button>Divide ÷</button>
+<h3 id="answer">Your answer appears here.</h3>
+</section>
+
+<section class="card" id="quiz">
+<h2>🧠 GK Quiz</h2>
+<p>What is the capital of India?</p>
+<button>Mumbai</button>
+<button>New Delhi</button>
+<button>Bhopal</button>
+<h3 id="feedback"></h3>
+</section>
+
+<footer>
+<h2>LEARNIFY ✨</h2>
+<p>Learn Today. Grow Tomorrow.</p>
+<p>Made with ❤️</p>
+<p>© 2026 LEARNIFY</p>
+</footer>
+
+
+
+
+
+</body></html>
+------MultipartBoundary--WAnb0qejYB1kAwzmc7f5k0V183N7QgOk4H1pqYIRdf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-d248a72f-a308-4351-b5f7-799e7d337611@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; font-family: Arial, sans-serif; background: rgb(244, 241, 255); color: rgb(41, 35, 68); }
+
+header { background: linear-gradient(120deg, rgb(89, 69, 219), rgb(161, 124, 255)); color: white; text-align: center; padding: 30px 15px; }
+
+header h1 { font-size: 34px; }
+
+nav { background: white; padding: 15px 5px; text-align: center; }
+
+nav a { color: rgb(89, 69, 219); text-decoration: none; margin: 8px; font-weight: bold; }
+
+.hero { text-align: center; padding: 35px 18px; }
+
+h2 { color: rgb(89, 69, 219); }
+
+.card { background: white; margin: 15px; padding: 22px; border-radius: 16px; box-shadow: rgba(0, 0, 0, 0.067) 0px 3px 12px; text-align: center; }
+
+button { background: rgb(101, 72, 223); color: white; padding: 12px 18px; border: 0px; border-radius: 9px; margin: 6px; font-size: 15px; }
+
+input { padding: 12px; width: 90%; margin: 7px; border: 1px solid rgb(204, 204, 204); border-radius: 8px; }
+
+footer { background: rgb(41, 35, 68); color: white; text-align: center; padding: 25px; }
+------MultipartBoundary--WAnb0qejYB1kAwzmc7f5k0V183N7QgOk4H1pqYIRdf----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-f8958747-6501-4a9a-9fae-7d70dfddc20c@mhtml.blink
+
+@charset "utf-8";
+
+﻿html[console-only], html[console-only] body { width: 100%; height: 100%; margin: 0px; overflow: hidden; background: var(--primary-color, #313131) !important; }
+
+c-console { --console-background: #313131; --console-background-text: #eee; --console-surface: #313131; --console-surface-text: #eee; --console-control: #414141; --console-control-text: #d6d3d3; --console-active: #555; --console-active-text: #fff; --console-border: rgba(204, 204, 204, 0.35); --console-muted: #aaa; --console-placeholder: #929292; --console-scrollbar: #666; --console-danger: #ff9b9b; --console-danger-fill: #a00000; --console-warning-fill: #ffb95c; --console-error-surface: #422; --console-warning-surface: #633; --console-link: #99f; --console-accent: rgb(120, 105, 225); --console-function: rgb(145, 136, 168); --console-success: rgb(59, 161, 59); box-sizing: border-box; display: flex; -webkit-box-orient: vertical; -webkit-box-direction: normal; flex-direction: column; position: fixed; top: var(--console-viewport-top, 0); left: var(--console-viewport-left, 0); width: var(--console-viewport-width, 100vw); height: var(--console-viewport-height, 100dvh); min-height: 0px; overflow: hidden; z-index: 99998; background: var(--console-background); color: var(--console-background-text); font-family: var(--app-font-family, Verdana, Geneva, Tahoma, sans-serif); color-scheme: dark; }
+
+html[console-only] c-console { --console-background: var(--primary-color, #313131); --console-background-text: var(--primary-text-color, #eee); --console-surface: var(--secondary-color, var(--primary-color, #313131)); --console-surface-text: var( --secondary-text-color, var(--primary-text-color, #eee) ); --console-control: var( --popup-background-color, var(--secondary-color, #414141) ); --console-control-text: var( --popup-text-color, var(--secondary-text-color, #d6d3d3) ); --console-active: var(--active-color, #555); --console-active-text: var(--active-text-color, #fff); --console-border: var(--border-color, rgba(204, 204, 204, 0.35)); --console-muted: var(--secondary-text-color, #aaa); --console-placeholder: var(--secondary-text-color, #929292); --console-scrollbar: var(--scrollbar-color, #666); --console-danger: var(--error-text-color, #ff9b9b); --console-danger-fill: var(--danger-color, #a00000); --console-warning-fill: var(--error-text-color, #ffb95c); --console-link: var(--link-text-color, #99f); --console-accent: var(--active-color, rgb(120, 105, 225)); --console-function: var(--secondary-text-color, rgb(145, 136, 168)); --console-success: var(--success-text-color, rgb(59, 161, 59)); }
+
+html[theme-type="light"] c-console { color-scheme: light; }
+
+c-console[standalone] { position: absolute; inset: 0px; width: auto; height: auto; }
+
+.__c-action { min-height: 32px; padding: 5px 8px; border: 0px; border-radius: 3px; background: rgba(0, 0, 0, 0); color: var(--console-surface-text); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 0.76rem; touch-action: manipulation; }
+
+.__c-action:active { background: var(--console-active); color: var(--console-active-text); }
+
+.__c-action-danger { color: var(--console-danger); }
+
+.__c-context { box-sizing: border-box; max-width: 112px; min-height: 32px; padding: 4px 20px 4px 6px; border: 0px; border-radius: 3px; outline: none; background: var(--console-control); color: var(--console-control-text); font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 0.7rem; }
+
+.__c-context:focus-visible { outline: 1px solid var(--console-active); outline-offset: -1px; }
+
+.__c-context:disabled { opacity: 0.55; }
+
+c-output { display: block; -webkit-box-flex: 1; flex: 1 1 100%; min-height: 0px; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--console-scrollbar) rgba(0,0,0,0); }
+
+c-output > .variable-virtual-spacer, c-output > .variable-virtual-items { display: block; width: 100%; }
+
+c-input { box-sizing: border-box; display: flex; -webkit-box-align: end; align-items: flex-end; gap: 6px; width: 100%; min-height: 96px; padding: 7px 7px max(8px,env(safe-area-inset-bottom)); background: var(--console-surface); color: var(--console-surface-text); }
+
+c-input::before { content: ">>"; align-self: flex-start; padding-top: 9px; color: var(--console-accent); font: italic 13px / 1 "Courier New", Courier, monospace; }
+
+#__c-input { box-sizing: border-box; display: block; -webkit-box-flex: 1; flex: 1 1 auto; width: 100%; min-width: 0px; min-height: 82px; max-height: 120px; margin: 0px; padding: 7px 3px; border: 0px; outline: none; resize: none; overflow-y: auto; background: rgba(0, 0, 0, 0); color: var(--console-surface-text); font: 13px / 1.45 "Courier New", Courier, monospace; caret-color: currentcolor !important; }
+
+c-input-actions { display: flex; -webkit-box-flex: 0; flex: 0 0 auto; -webkit-box-align: center; align-items: center; gap: 2px; padding-bottom: 2px; }
+
+#__c-input::-webkit-input-placeholder { color: var(--console-placeholder); opacity: 0.75; }
+
+#__c-input::placeholder { color: var(--console-placeholder); opacity: 0.75; }
+
+@supports (-webkit-touch-callout: none) {
+  #__c-input, .__c-context { font-size: 16px; }
+}
+
+#__c-input:disabled { opacity: 0.55; }
+
+c-message { box-sizing: border-box; display: flex; position: relative; flex-wrap: wrap; min-height: 45px; padding: 5px 7px 4px; border-bottom: 1px solid var(--console-border); background: var(--console-surface); color: var(--console-surface-text); font-size: 0.9rem; }
+
+c-message[log-level="error"] { background: var(--console-error-surface); }
+
+@supports (color: color-mix(in srgb, red 50%, transparent)) {
+  c-message[log-level="error"] { background: color-mix(in srgb, var(--console-danger-fill) 16%, var(--console-surface)); }
+}
+
+c-message[log-level="warn"] { background: var(--console-warning-surface); }
+
+@supports (color: color-mix(in srgb, red 50%, transparent)) {
+  c-message[log-level="warn"] { background: color-mix(in srgb, var(--console-warning-fill) 20%, var(--console-surface)); }
+}
+
+c-text, c-code { box-sizing: border-box; display: block; width: 100%; max-width: 100%; padding: 2px 4px; overflow-wrap: anywhere; white-space: pre-wrap; font: 0.9rem / 1.45 Verdana, Geneva, Tahoma, sans-serif; }
+
+c-code { position: relative; padding-right: 42px; overflow-x: auto; color: var(--console-surface-text); font-family: "Courier New", Courier, monospace; white-space: pre-wrap; cursor: pointer; }
+
+c-code::before { content: ">>"; padding-right: 5px; font-style: italic; }
+
+c-code::after { content: "use"; position: absolute; top: 1px; right: 1px; padding: 1px 6px; border-radius: 3px; background: var(--console-active); color: var(--console-active-text); font: .62rem/1.4 var(--app-font-family, sans-serif); }
+
+c-stack { box-sizing: border-box; display: flex; -webkit-box-flex: 1; flex: 1 0 100%; -webkit-box-pack: justify; justify-content: space-between; gap: 8px; min-width: 0px; margin-top: 3px; padding: 3px 4px 0px; color: var(--console-muted); opacity: 0.8; font-size: 0.7rem; }
+
+c-date, c-trace { min-width: 0px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+c-trace { direction: rtl; text-align: right; }
+
+c-object { color: var(--console-link); text-decoration: underline; }
+
+c-line { display: block; }
+
+c-line > c-text { display: inline; width: auto; padding: 0px; }
+
+c-key { margin-right: 5px; color: var(--console-accent); font-size: 0.9rem; }
+
+c-text.__c-boolean, c-text.__c-number, c-text.__c-symbol { color: var(--console-accent); }
+
+c-text.__c-function { color: var(--console-function); font-family: "Courier New", Courier, monospace; }
+
+c-text.__c-object, c-text.__c-undefined { color: var(--console-success); }
+
+c-text.__c-string { color: var(--console-success); }
+
+c-text.__c-string:not(.no-quotes)::before { content: "\""; margin-right: 2px; }
+
+c-text.__c-string:not(.no-quotes)::after { content: "\""; margin-left: 2px; }
+
+c-group { display: none; margin-left: 14px; }
+
+c-type[type="body-toggler"] { cursor: pointer; user-select: none; }
+
+c-type[type="body-toggler"].__show-data + c-group { display: block; }
+
+c-type[type="body-toggler"]::before { display: inline-block; content: "▸"; margin-right: 3px; }
+
+c-type[type="body-toggler"]::after { content: " {…}"; }
+
+c-type[type="body-toggler"].__show-data::before { content: "▾"; }
+
+c-type[type="body-toggler"].__show-data::after { display: none; }
+
+c-table { display: table; width: 100%; border-collapse: collapse; color: var(--console-surface-text); }
+
+c-table c-row { display: table-row; border-bottom: 1px solid var(--console-border); }
+
+c-table c-cell { display: table-cell; padding: 5px; }
+
+c-toggler { position: fixed; top: 0px; left: 0px; width: 30px; height: 30px; border-radius: 50%; z-index: 99999; opacity: 0.5; background-color: rgb(255, 255, 255); background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAQAAABKfvVzAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAE9JREFUOMtjYBh0gBHO+k+cSkYilcPVMpHqpIHRwIgUFERp+I8SekQ5CY8WXH7AqYWJyGglqIERV3QykaYcV7DiSSwsODw8yJIGdTPQIAQAg9gKJl7UINwAAAAASUVORK5CYII="); background-position: center center; background-repeat: no-repeat; background-size: 24px auto; box-shadow: rgba(0, 0, 0, 0.4) -2px 2px 8px; touch-action: none; }
+
+c-toggler:active { opacity: 0.8; }
+
+[hidden] { display: none !important; }
+
+@supports not (height: 100dvh) {
+  c-console { height: var(--console-viewport-height, 100vh); }
+}
+------MultipartBoundary--WAnb0qejYB1kAwzmc7f5k0V183N7QgOk4H1pqYIRdf------
