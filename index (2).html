@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEARNIFY</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f1ff; color: #292344; }
+    header { background: linear-gradient(120deg, #5945db, #9b6df4); color: white; text-align: center; padding: 58px 16px; }
+    header h1 { font-size: clamp(34px, 8vw, 52px); margin: 12px 0 18px; }
+    header p { font-size: 20px; margin: 0; }
+    nav { background: white; padding: 17px 8px; text-align: center; position: sticky; top: 0; }
+    nav a { color: #5945db; text-decoration: none; margin: 0 12px; font-weight: bold; font-size: 18px; }
+    main { max-width: 900px; margin: auto; padding: 28px 16px; }
+    .welcome { text-align: center; padding: 55px 8px; }
+    .welcome h2 { color: #5945db; font-size: 32px; }
+    .welcome p { font-size: 19px; line-height: 1.6; }
+    .card { background: white; border-radius: 22px; padding: 26px; margin: 24px 0; box-shadow: 0 5px 20px #34226b12; }
+    .card h2 { color: #5945db; text-align: center; }
+    .words { text-align: center; font-size: 19px; line-height: 1.9; }
+    label { display: block; margin: 12px 0 6px; font-weight: bold; }
+    input { width: 100%; max-width: 220px; padding: 12px; border: 1px solid #c9c3e6; border-radius: 9px; font-size: 17px; }
+    button { background: #5945db; color: white; border: 0; border-radius: 10px; padding: 12px 18px; font-size: 16px; font-weight: bold; margin: 8px 5px 0 0; cursor: pointer; }
+    button:hover { opacity: .9; }
+    .result { font-weight: bold; min-height: 24px; margin-top: 12px; }
+    footer { text-align: center; padding: 24px; color: #625b7e; }
+  </style>
+</head>
+<body>
+  <header id="home">
+    <h1>LEARNIFY ✨</h1>
+    <p>Learn Something New Every Day</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#learn">Learn</a>
+    <a href="#tools">Tools</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+  <main>
+    <section class="welcome">
+      <h2>Welcome to LEARNIFY!</h2>
+      <p>Your learning journey starts here.</p>
+      <p>Learn English, Maths and General Knowledge.</p>
+    </section>
+    <section class="card" id="learn">
+      <h2>🇬🇧 English Learning</h2>
+      <div class="words">
+        Hello = Namaste<br>
+        Thank You = Dhanyavaad<br>
+        Beautiful = Sundar<br>
+        Knowledge = Gyaan
+      </div>
+    </section>
+    <section class="card">
+      <h2>📚 Study Tips</h2>
+      <p>1. Study in short, focused sessions.</p>
+      <p>2. Take small breaks between topics.</p>
+      <p>3. Revise what you learned every day.</p>
+      <p>4. Practise questions instead of only reading.</p>
+    </section>
+    <section class="card" id="tools">
+      <h2>🧮 Simple Calculator</h2>
+      <label for="num1">First number</label>
+      <input id="num1" type="number" placeholder="Enter a number">
+      <label for="num2">Second number</label>
+      <input id="num2" type="number" placeholder="Enter a number">
+      <div>
+        <button onclick="calculate('+')">Add +</button>
+        <button onclick="calculate('-')">Subtract −</button>
+        <button onclick="calculate('*')">Multiply ×</button>
+        <button onclick="calculate('/')">Divide ÷</button>
+      </div>
+      <p class="result" id="calcResult" aria-live="polite"></p>
+    </section>
+    <section class="card" id="quiz">
+      <h2>🌍 General Knowledge Quiz</h2>
+      <p><strong>Which planet is known as the Red Planet?</strong></p>
+      <button onclick="answer(false)">Earth</button>
+      <button onclick="answer(true)">Mars</button>
+      <button onclick="answer(false)">Venus</button>
+      <p class="result" id="quizResult" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>Made for learning • LEARNIFY</footer>
+  <script>
+    function calculate(operator) {
+      const a = Number(document.getElementById('num1').value);
+      const b = Number(document.getElementById('num2').value);
+      const out = document.getElementById('calcResult');
+      if (document.getElementById('num1').value === '' || document.getElementById('num2').value === '') {
+        out.textContent = 'Please enter both numbers.';
+        return;
+      }
+      if (operator === '/' && b === 0) {
+        out.textContent = 'Cannot divide by zero.';
+        return;
+      }
+      let result;
+      if (operator === '+') result = a + b;
+      if (operator === '-') result = a - b;
+      if (operator === '*') result = a * b;
+      if (operator === '/') result = a / b;
+      out.textContent = 'Answer: ' + result;
+    }
+    function answer(correct) {
+      document.getElementById('quizResult').textContent = correct ? 'Correct! Mars is the Red Planet. 🎉' : 'Not quite. Try again!';
+    }
+  </script>
+</body>
+</html>
